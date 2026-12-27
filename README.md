@@ -1,4 +1,7 @@
 # n8n-automacoes
+
+ [Política de Privacidade](#política-de-privacidade) | [Termos de Serviço](#termos-de-serviço)
+
  
 ## Politica de Privacidade
 Automação de uso pessoal que conecta o n8n ao Google Agenda
