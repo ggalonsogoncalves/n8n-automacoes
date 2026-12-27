@@ -1,6 +1,6 @@
 # n8n-automacoes
  
-## Política de Privacidade
+## Politica de Privacidade
 Automação de uso pessoal que conecta o n8n ao Google Agenda
 para consultar, criar, atualizar e excluir eventos.
 
@@ -22,7 +22,7 @@ para consultar, criar, atualizar e excluir eventos.
   https://myaccount.google.com/permissions
 - **Contato:** gustavogoncalvesalonso@gmail.com
 
-## Termos de Serviço
+## Termos de Servico
 
 - **Finalidade:** este app é uma automação de uso pessoal para consultar
   e gerenciar eventos do Google Agenda com um agente de IA.
